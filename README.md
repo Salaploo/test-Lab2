@@ -128,4 +128,4 @@ emoji-cheat-sheet.com
 Markup : Code appears between colons :EMOJICODE:
 :mask:
 
-WORAMET KAMTI 682115041
+Ranchida Palavichai 682115039
